@@ -7,7 +7,6 @@ I'm building toward one goal: **designing the intelligence layer of autonomous m
 Not chatbots. Real machines!
 
 ## 🤖 What I'm Working on
-- **SAT prep (current sole focus)** — targeting a Dec 2, 2026 sitting, aiming for UTA's Presidential Scholarship
 - 🚗 **[Car AI Diagnosis App](#)** — a mobile app that diagnoses car problems using AI, built to earn revenue, launching test market in Turkmenistan
 - **Python engineering projects** — OOP tools, sensor simulators, data scripts
 - **Pre-departure prep** — C++, Algebra, calculus, robotics fundamentals (paused until after the SAT)
@@ -39,7 +38,6 @@ An AI-powered mobile app that helps drivers diagnose car problems, built end-to-
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ## 📚 Currently learning
-![SAT](https://img.shields.io/badge/SAT_Prep-Reading_%7C_Math-8A2BE2?style=flat)
 ![C++](https://img.shields.io/badge/C++-learncpp.com-00599C?style=flat)
 ![Calculus](https://img.shields.io/badge/Calculus_I-Khan_Academy-854F0B?style=flat)
 ![LinAlg](https://img.shields.io/badge/Linear_Algebra-3Blue1Brown-534AB7?style=flat)
@@ -50,8 +48,8 @@ An AI-powered mobile app that helps drivers diagnose car problems, built end-to-
 |---|---|---|---|
 | Foundation | May–Jul 2026 | C++, Algebra, Python depth | ✅ Done |
 | Applications | Jul–Aug 2026 | University application, term change to Fall 2027 | ✅ Done |
-| Testing | Sep–Dec 2026 | SAT prep (target 1450–1600), Duolingo English Test (target 145+) | 🔁 In Progress |
-| Systems | Dec 2026–Aug 2027 | Pointers, Calculus, Linear Algebra, hardware, robotics fundamentals | ⏳ Upcoming |
+| Testing | Sep–Dec 2026 | SAT prep| ✅ Done |
+| Systems | Dec 2026–Aug 2027 | Pointers, Calculus, Linear Algebra, hardware, robotics fundamentals | 🔁 In Progress |
 | University | Fall 2027 | Computer Engineering — UT Arlington | 🎯 Goal |
 | Capstone | 2028+ | ROS 2, ML, autonomous system | ⏳ Upcoming |
 
