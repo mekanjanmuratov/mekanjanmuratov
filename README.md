@@ -55,7 +55,7 @@ An AI-powered mobile app that helps drivers diagnose car problems, built end-to-
 
 ## 🎓 University
 **Admitted to UT Arlington (BSCpE)** — Fall 2027, Computer Engineering,
-focused on AI systems and embedded robotics. SAT score submission pending ahead of Dec 2, 2026, as part of a Presidential Scholarship push.
+focused on AI systems and embedded robotics.
 
 ## 📫 Reach me
 🌐 Email: janmyradowm892@gmail.com
